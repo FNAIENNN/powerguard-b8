@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "PowerGuard")(type "KiCad")(uri "${KIPRJMOD}/PowerGuard.pretty")(options "")(descr "Meter sensor")))

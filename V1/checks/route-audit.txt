@@ -1,0 +1,19 @@
+PowerGuard V1   |   Independent checks on the saved KiCad board
+Board SHA256  8481fbad74bf47d43453e2a06e8778167b8262dd794f5b7e2e2f4ec8634feac2
+
+Schematic netlist to PCB correspondence    128 distinct reference / pin pairs checked
+Numbered copper pads checked              128 including repeated pads
+Active nets                              60
+Intentional no-connect nets                0
+Segments checked                          92
+Vias                                      0 including 0 GND stitches
+Off-axis track segments                   0
+45 degree changes of direction             24
+90 degree inline bends                     0
+Branches outside pads                      0
+Collinear overlaps and crossovers          0 issues total
+
+
+Checks use the actual KiCad PCB, its separately exported XML netlist and pin expectations for this board.
+The angle test examines same-layer, two-segment bends outside pad copper. Branches, pad entries and layer changes are separate. Pours are verified by KiCad DRC.
+Connectivity cannot verify thermal limits, noise, protection, isolation, firmware, audio or measured accuracy.

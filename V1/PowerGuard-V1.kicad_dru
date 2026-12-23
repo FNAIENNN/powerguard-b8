@@ -1,0 +1,31 @@
+(version 1)
+(rule "B6 R to secondaries - geometry hold"
+ (condition "(A.NetName == 'R_A*' || A.NetName == 'R_B*') && (B.NetName == 'V?' || B.NetName == 'RET_*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 primary rows R to Y"
+ (condition "(A.NetName == 'R_A*' || A.NetName == 'R_B*') && (B.NetName == 'Y_A*' || B.NetName == 'Y_B*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 primary rows R to B"
+ (condition "(A.NetName == 'R_A*' || A.NetName == 'R_B*') && (B.NetName == 'B_A*' || B.NetName == 'B_B*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 primary rows R to G"
+ (condition "(A.NetName == 'R_A*' || A.NetName == 'R_B*') && (B.NetName == 'G_A*' || B.NetName == 'G_B*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 Y to secondaries - geometry hold"
+ (condition "(A.NetName == 'Y_A*' || A.NetName == 'Y_B*') && (B.NetName == 'V?' || B.NetName == 'RET_*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 primary rows Y to B"
+ (condition "(A.NetName == 'Y_A*' || A.NetName == 'Y_B*') && (B.NetName == 'B_A*' || B.NetName == 'B_B*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 primary rows Y to G"
+ (condition "(A.NetName == 'Y_A*' || A.NetName == 'Y_B*') && (B.NetName == 'G_A*' || B.NetName == 'G_B*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 B to secondaries - geometry hold"
+ (condition "(A.NetName == 'B_A*' || A.NetName == 'B_B*') && (B.NetName == 'V?' || B.NetName == 'RET_*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 primary rows B to G"
+ (condition "(A.NetName == 'B_A*' || A.NetName == 'B_B*') && (B.NetName == 'G_A*' || B.NetName == 'G_B*')")
+ (constraint clearance (min 8.1mm)))
+(rule "B6 G to secondaries - geometry hold"
+ (condition "(A.NetName == 'G_A*' || A.NetName == 'G_B*') && (B.NetName == 'V?' || B.NetName == 'RET_*')")
+ (constraint clearance (min 8.1mm)))

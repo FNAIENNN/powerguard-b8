@@ -1,0 +1,1769 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>PowerGuard-V1.kicad_sch</source>
+    <date>2026-12-22T21:01:44</date>
+    <tool>Eeschema 10.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>PowerGuard   |   Voltage transducers</title>
+        <company>Farm monitoring   /   Bench evaluation only</company>
+        <rev>B8 / V1</rev>
+        <date>2026-12-20</date>
+        <source>PowerGuard-V1.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="H1">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="H0_point" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>15de9f5b-affd-59d3-8174-555cd280d045</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H2">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="H0_point" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5510f504-6c47-5fb0-bc2f-6f7edfc3f12a</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H3">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="H0_point" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5714a273-c4a1-5cb3-b9ba-4d5abed5700a</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H4">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <fields>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="H0_point" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d43dd0a-2f83-5087-946c-2e9af062d15b</tstamps>
+      <units>
+        <unit name="A">
+          <pins/>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>VR OUT</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_block" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>790308e8-d6e9-51ca-8747-8ba4bcb86057</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>VY OUT</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_block" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7e4c0c4d-daf2-55a1-97e3-c00de69cc18c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>VB OUT</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_block" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e1790f76-d00d-556b-9990-58f5218591d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>VG OUT</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_block" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb0385ef-8eef-5b8c-a71c-113c56c854b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>R source</value>
+      <footprint>PowerGuard:LeadPair</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:LeadPair</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_sense" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4dd6b152-d317-573e-9024-e0f57d8caab2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J12">
+      <value>Y source</value>
+      <footprint>PowerGuard:LeadPair</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:LeadPair</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_sense" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54b62fc1-402e-5632-8ac1-344c252e5c2a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J13">
+      <value>B source</value>
+      <footprint>PowerGuard:LeadPair</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:LeadPair</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_sense" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc7bb6cd-a7ab-5ca7-9172-46f54d160cf7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J14">
+      <value>G source</value>
+      <footprint>PowerGuard:LeadPair</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:LeadPair</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="J2_sense" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67368586-9e66-56f9-b0bb-8f465db855cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>34df3d95-621f-593f-baa3-acc1c16060ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e56a5e77-407b-5966-9bfa-7f2ff49be1c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9167df8a-34e2-5360-ad6e-b9b9056b7912</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8fefcf47-206a-5cd4-8845-ac9405b9e5c2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d6cc7c3-5bd4-5215-9f5d-d57755e30f18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>063dc5f1-b77c-56b3-beae-241e064bb2cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c83bbb13-3ea1-55aa-8a03-576992da7bda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8dd2d4d-c99b-5522-8ddf-fb99e833413d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>66596956-abb3-5841-bc8d-bd3503718d25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7a78de5d-d3a3-52a8-8c99-32e9d113ae1c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7793c232-7bce-5403-b89c-84fa209c95d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62d417a7-da3f-5b65-ac81-4cfca395ac9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3206116e-9814-594b-b458-a0e6fc056ac8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39b0b282-1b3b-56eb-b457-c967701687b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5e34651-3891-5c5c-8f2d-22cdaa969773</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5d78d537-384e-5d21-85dc-a2eab3a70f7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb496647-6bec-5569-baa8-ff4f67f0a4a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c80eade4-97b5-521d-929d-648a749393af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c6ee740-778f-5843-8db2-4072f8de9acb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e608a13e-4f1a-5dc7-b901-15c03345dc01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b506f22-881c-5fd2-b6de-517f5383adac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>16531757-0aaa-5238-893a-0809a1f82a57</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2508a76d-407e-57e7-bb5f-e5ebda660ec6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e638be00-e526-5441-a84a-440c4ef17e21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62e37706-bb30-5f1e-a20a-341cd4324e0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e98f9c94-0574-5ff0-afa5-bd904a5fee60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2313cec-aff2-587f-ab5b-580644075ef2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>876417bd-ed9d-5e23-abda-67effb8c08f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca06cb44-1d79-5422-b54f-a1594f080013</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2c4342ed-322c-595f-b94c-860386eadb69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54f4a91d-8571-590b-98f5-301ec2511853</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5c76d01-10f2-5856-b6a3-3009efe5d738</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58f26f32-f046-5361-a31d-96109f5072b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5aa1564c-a1fd-5f35-b18a-e2791be5dd52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f805fe39-4dbb-5147-b5f5-0833c7a2b06e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9fea497-dbe8-51c4-9397-d713338f0a4c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>136533e9-bf2c-533d-8205-3498c3805a50</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8dedd00-3c3c-5e53-86b7-e81a7680e12d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1894e67-353c-5687-89f4-d3bf37186e8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>30k 1%</value>
+      <footprint>Resistor_SMD:R_2512_6332Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_2512_6332Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_row" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dbca3d46-31c0-5fb9-9077-6b49b5d04e4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca51eaa6-024d-52d7-a347-610146603b1a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eeb07bff-ad09-5591-bd29-1c44f33aed75</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>389e3c46-57b6-5aba-98a9-3f4d2c7ef5e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R44">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bff2542c-a127-5a96-a70e-75e5c0070185</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R45">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>344e2dc5-7afd-5666-95d0-568c2e2ccb9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R46">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d153f55-bc4b-53fd-97d2-b7391965383e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R47">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f09e4d5c-db75-50cd-b7b4-3c2707675e3b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R48">
+      <value>49R9</value>
+      <footprint>Resistor_SMD:R_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="R2_col" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c896a95b-1aaa-5c71-b70d-525306e1f4c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T1">
+      <value>ZMPT101B</value>
+      <footprint>PowerGuard:ZMPT101B</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:ZMPT101B</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="T4_xf" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e38cedd-a193-5efa-bcbe-a7cfc1dc2a00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T2">
+      <value>ZMPT101B</value>
+      <footprint>PowerGuard:ZMPT101B</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:ZMPT101B</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="T4_xf" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ba54305-0eb5-5cbc-87a0-7a4b6efc418a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T3">
+      <value>ZMPT101B</value>
+      <footprint>PowerGuard:ZMPT101B</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:ZMPT101B</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="T4_xf" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ccb81e4-dc98-5dd6-bbf1-b1ff3b25d5d8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="T4">
+      <value>ZMPT101B</value>
+      <footprint>PowerGuard:ZMPT101B</footprint>
+      <fields>
+        <field name="Footprint">PowerGuard:ZMPT101B</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="PG_V1" part="T4_xf" description=""/>
+      <property name="Sheetname" value="PowerGuard-V1"/>
+      <property name="Sheetfile" value="PowerGuard-V1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ff23465-895e-55b3-9715-00135ce4dae7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="PG_V1" part="H0_point">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">H0_point</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+    </libpart>
+    <libpart lib="PG_V1" part="J2_block">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J2_block</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PG_V1" part="J2_sense">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">J2_sense</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PG_V1" part="R2_col">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R2_col</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PG_V1" part="R2_row">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R2_row</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="PG_V1" part="T4_xf">
+      <fields>
+        <field name="Reference">T</field>
+        <field name="Value">T4_xf</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="S1" type="passive"/>
+        <pin num="4" name="S2" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="PG_V1">
+      <uri>${KIPRJMOD}/PG_V1.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="B_A" class="Default">
+      <node ref="J13" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="B_A1" class="Default">
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="B_A2" class="Default">
+      <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="B_A3" class="Default">
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="B_A4" class="Default">
+      <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="B_A5" class="Default">
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="T3" pin="1" pinfunction="P1_1" pintype="passive"/>
+    </net>
+    <net code="7" name="B_B" class="Default">
+      <node ref="J13" pin="2" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="B_B1" class="Default">
+      <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="B_B2" class="Default">
+      <node ref="R27" pin="2" pintype="passive"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+    </net>
+    <net code="10" name="B_B3" class="Default">
+      <node ref="R28" pin="2" pintype="passive"/>
+      <node ref="R29" pin="1" pintype="passive"/>
+    </net>
+    <net code="11" name="B_B4" class="Default">
+      <node ref="R29" pin="2" pintype="passive"/>
+      <node ref="R30" pin="1" pintype="passive"/>
+    </net>
+    <net code="12" name="B_B5" class="Default">
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="T3" pin="2" pinfunction="P2_2" pintype="passive"/>
+    </net>
+    <net code="13" name="G_A" class="Default">
+      <node ref="J14" pin="1" pintype="passive"/>
+      <node ref="R31" pin="1" pintype="passive"/>
+    </net>
+    <net code="14" name="G_A1" class="Default">
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R32" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="G_A2" class="Default">
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R33" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="G_A3" class="Default">
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R34" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="G_A4" class="Default">
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="1" pintype="passive"/>
+    </net>
+    <net code="18" name="G_A5" class="Default">
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="T4" pin="1" pinfunction="P1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="G_B" class="Default">
+      <node ref="J14" pin="2" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="G_B1" class="Default">
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="R37" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="G_B2" class="Default">
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="R38" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="G_B3" class="Default">
+      <node ref="R38" pin="2" pintype="passive"/>
+      <node ref="R39" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="G_B4" class="Default">
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="R40" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="G_B5" class="Default">
+      <node ref="R40" pin="2" pintype="passive"/>
+      <node ref="T4" pin="2" pinfunction="P2_2" pintype="passive"/>
+    </net>
+    <net code="25" name="RAW_B" class="Default">
+      <node ref="R47" pin="1" pintype="passive"/>
+      <node ref="T3" pin="3" pinfunction="S1_3" pintype="passive"/>
+    </net>
+    <net code="26" name="RAW_G" class="Default">
+      <node ref="R48" pin="1" pintype="passive"/>
+      <node ref="T4" pin="3" pinfunction="S1_3" pintype="passive"/>
+    </net>
+    <net code="27" name="RAW_R" class="Default">
+      <node ref="R45" pin="1" pintype="passive"/>
+      <node ref="T1" pin="3" pinfunction="S1_3" pintype="passive"/>
+    </net>
+    <net code="28" name="RAW_Y" class="Default">
+      <node ref="R46" pin="1" pintype="passive"/>
+      <node ref="T2" pin="3" pinfunction="S1_3" pintype="passive"/>
+    </net>
+    <net code="29" name="RET_B" class="Default">
+      <node ref="J3" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R43" pin="2" pintype="passive"/>
+      <node ref="T3" pin="4" pinfunction="S2_4" pintype="passive"/>
+    </net>
+    <net code="30" name="RET_G" class="Default">
+      <node ref="J4" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="T4" pin="4" pinfunction="S2_4" pintype="passive"/>
+    </net>
+    <net code="31" name="RET_R" class="Default">
+      <node ref="J1" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R41" pin="2" pintype="passive"/>
+      <node ref="T1" pin="4" pinfunction="S2_4" pintype="passive"/>
+    </net>
+    <net code="32" name="RET_Y" class="Default">
+      <node ref="J2" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="T2" pin="4" pinfunction="S2_4" pintype="passive"/>
+    </net>
+    <net code="33" name="R_A" class="Default">
+      <node ref="J11" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="34" name="R_A1" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="35" name="R_A2" class="Default">
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="36" name="R_A3" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="37" name="R_A4" class="Default">
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="38" name="R_A5" class="Default">
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="T1" pin="1" pinfunction="P1_1" pintype="passive"/>
+    </net>
+    <net code="39" name="R_B" class="Default">
+      <node ref="J11" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="40" name="R_B1" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="41" name="R_B2" class="Default">
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="42" name="R_B3" class="Default">
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="43" name="R_B4" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="44" name="R_B5" class="Default">
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="T1" pin="2" pinfunction="P2_2" pintype="passive"/>
+    </net>
+    <net code="45" name="VB" class="Default">
+      <node ref="J3" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R43" pin="1" pintype="passive"/>
+      <node ref="R47" pin="2" pintype="passive"/>
+    </net>
+    <net code="46" name="VG" class="Default">
+      <node ref="J4" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+      <node ref="R48" pin="2" pintype="passive"/>
+    </net>
+    <net code="47" name="VR" class="Default">
+      <node ref="J1" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="R45" pin="2" pintype="passive"/>
+    </net>
+    <net code="48" name="VY" class="Default">
+      <node ref="J2" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R42" pin="1" pintype="passive"/>
+      <node ref="R46" pin="2" pintype="passive"/>
+    </net>
+    <net code="49" name="Y_A" class="Default">
+      <node ref="J12" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="50" name="Y_A1" class="Default">
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="51" name="Y_A2" class="Default">
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="52" name="Y_A3" class="Default">
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="53" name="Y_A4" class="Default">
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="54" name="Y_A5" class="Default">
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="T2" pin="1" pinfunction="P1_1" pintype="passive"/>
+    </net>
+    <net code="55" name="Y_B" class="Default">
+      <node ref="J12" pin="2" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="56" name="Y_B1" class="Default">
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+    </net>
+    <net code="57" name="Y_B2" class="Default">
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+    </net>
+    <net code="58" name="Y_B3" class="Default">
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+    </net>
+    <net code="59" name="Y_B4" class="Default">
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="60" name="Y_B5" class="Default">
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="T2" pin="2" pinfunction="P2_2" pintype="passive"/>
+    </net>
+  </nets>
+</export>
